@@ -2395,7 +2395,7 @@
     {"value": "元首", "pinyin": "yuan2 shou3", "definition": "head of state; monarch; king"},
     {"value": "開通", "pinyin": "kai1 tong", "definition": "to clear obstacles; to inspire; to enlighten; to enable; open-minded"},
     {"value": "仍然", "pinyin": "reng2 ran2", "definition": "still; yet; as before"},
-    {"value": "瑤柱", "pinyin": "yao2 zhu4", "definition": "dried scallops"},
+    {"value": "瑤柱", "pinyin": "yao2 zhu4", "definition": "dried scallops", "tags": ["food"]},
     {"value": "功效", "pinyin": "gong1 xiao4", "definition": "efficiency; efficacy; achievement"},
     {"value": "指尖", "pinyin": "zhi3 jian1", "definition": "fingertip"},
     {"value": "嘎", "pinyin": "ga1", "definition": "a short but loud sound; crack; creak; screech"},
@@ -2838,5 +2838,12 @@
     {"value": "傻子", "pinyin": "sha3 zi", "definition": "fool; idiot"},
     {"value": "遊戲", "pinyin": "you2 xi4", "definition": "game; to play"},
     {"value": "閉鎖", "pinyin": "bi4 suo3", "definition": "to block; to shut; to lock; to close off"},
-    {"value": "自重", "pinyin": "zi4 zhong4", "definition": "to conduct oneself with dignity; to be dignified"}
+    {"value": "自重", "pinyin": "zi4 zhong4", "definition": "to conduct oneself with dignity; to be dignified"},
+    {"value": "集齊", "pinyin": "ji2 qi2", "definition": "to collect the complete set of something"},
+    {"value": "接連", "pinyin": "jie1 lian2", "definition": "in a row; in succession; to link; to connect"},
+    {"value": "耐熱", "pinyin": "nai4 re4", "definition": "heat-resistant; to tolerate heat"},
+    {"value": "偷懶", "pinyin": "tou1 lan3", "definition": "to lie down on the job; to shirk one's duties; to slack off"},
+    {"value": "未知", "pinyin": "wei4 zhi1", "definition": "unknown"},
+    {"value": "琢", "pinyin": "zhuo2", "definition": "to carve or cut jade or gemstone"},
+    {"value": "惰", "pinyin": "duo4", "definition": "lazy; indolent"}
 ]

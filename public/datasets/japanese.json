@@ -770,5 +770,14 @@
     {"value": "隠れる", "romaji": "kakureru (かくれる)", "definition": "to hide; to conceal; to take cover"},
     {"value": "卑劣", "romaji": "hiretsu (ひれつ)", "definition": "mean; despicable; dirty; cowardly"},
     {"value": "閉鎖", "romaji": "heisa (へいさ)", "definition": "closure; closing down"},
-    {"value": "広場", "romaji": "hiroba (ひろば)", "definition": "open area; plaza"}
+    {"value": "広場", "romaji": "hiroba (ひろば)", "definition": "open area; plaza"},
+    {"value": "尾頭付き", "romaji": "okashiratsuki (おかしらつき)", "definition": "head and tail intact"},
+    {"value": "寿命", "romaji": "jumyou (じゅみょう)", "definition": "being at the end of one's lifespan; lifespan"},
+    {"value": "行儀", "romaji": "gyougi (ぎょうぎ)", "definition": "manners"},
+    {"value": "搬送", "romaji": "hansou (はんそう)", "definition": "conveyance; transportation"},
+    {"value": "三位", "romaji": "sanmi (さんみ)", "definition": "3rd rank"},
+    {"value": "今度", "romaji": "kondo (こんど)", "definition": "this time; now"},
+    {"value": "限り", "romaji": "kagiri (かぎり)", "definition": "limit; degree; the end; the last"},
+    {"value": "批評", "romaji": "hihyou (ひひょう)", "definition": "criticism; critique"},
+    {"value": "未知", "romaji": "michi (みち)", "definition": "unknown"}
 ]
